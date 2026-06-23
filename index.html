@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ConectaMente — Bienestar emocional, terapia y crecimiento personal</title>
+<meta name="description" content="Encuentra profesionales, recursos y una comunidad para tu bienestar emocional. Primera sesión psicológica gratis." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="24" cy="28" r="14" fill="var(--sage-tint)"/>
+        <path d="M24 28C24 28 21 18 12 16C12 16 13 26 24 28Z" fill="var(--sage)"/>
+        <path d="M24 28C24 28 27 16 38 14C38 14 37 25 24 28Z" fill="var(--sage-deep)"/>
+        <circle cx="24" cy="30" r="9" fill="var(--ochre)"/>
+      </svg>
+      ConectaMente
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#beneficios">Beneficios</a>
+      <a href="#profesionales">Profesionales</a>
+      <a href="#talleres">Talleres</a>
+      <a href="#recursos">Recursos</a>
+      <a href="planes.html">Planes</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Cambiar entre modo claro y oscuro">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19v2.4M4.3 4.3l1.7 1.7M18 18l1.7 1.7M2.5 12h2.4M19 12h2.4M4.3 19.7l1.7-1.7M18 6l1.7-1.7" stroke-linecap="round"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" stroke-linejoin="round"/></svg>
+      </button>
+      <a href="auth.html" class="btn btn-ghost btn-sm">Iniciar sesión</a>
+      <a href="auth.html?modo=registro" class="btn btn-primary btn-sm">Comenzar gratis</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-copy">
+      <span class="eyebrow">Bienestar emocional, a tu ritmo</span>
+      <h1>Un espacio para entender lo que sientes y <em>crecer</em> desde ahí</h1>
+      <p class="lede">ConectaMente reúne terapia, coaching, mentoría, recursos y una comunidad cercana, para que encuentres apoyo sin importar en qué punto del camino estés.</p>
+      <div class="hero-ctas">
+        <a href="auth.html?modo=registro" class="btn btn-primary">Comenzar gratis</a>
+        <a href="profesionales.html" class="btn btn-ghost">Encontrar un profesional</a>
+      </div>
+      <div class="hero-trust">
+        <span class="avatars">
+          <span style="background:var(--terra)"></span>
+          <span style="background:var(--sage)"></span>
+          <span style="background:var(--ochre)"></span>
+          <span style="background:var(--plum)"></span>
+        </span>
+        <span>Más de 40.000 personas ya iniciaron su proceso</span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="blob" aria-hidden="true"></div>
+      <div class="float-card card-mood">
+        <span class="dot" style="background:var(--sage)"></span>
+        Hoy me siento en calma
+      </div>
+      <div class="float-card card-streak">
+        <span class="dot" style="background:var(--ochre)"></span>
+        12 días de constancia
+      </div>
+      <!-- BROTE — mascota de la plataforma, estado "pleno" -->
+      <svg viewBox="0 0 320 320" aria-hidden="true">
+        <ellipse cx="160" cy="270" rx="92" ry="14" fill="var(--sage-tint)" opacity="0.6"/>
+        <path d="M160 220C160 220 145 150 90 130C90 130 100 195 160 220Z" fill="var(--sage)"/>
+        <path d="M160 220C160 220 175 145 230 122C230 122 222 190 160 220Z" fill="var(--sage-deep)"/>
+        <circle cx="160" cy="225" r="78" fill="var(--ochre)"/>
+        <circle cx="160" cy="225" r="78" fill="none" stroke="var(--ochre-deep)" stroke-width="2" opacity="0.25"/>
+        <circle cx="133" cy="215" r="6.5" fill="var(--ink)"/>
+        <circle cx="187" cy="215" r="6.5" fill="var(--ink)"/>
+        <path d="M138 245C148 256 172 256 182 245" stroke="var(--ink)" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+        <circle cx="117" cy="232" r="9" fill="var(--terra)" opacity="0.35"/>
+        <circle cx="203" cy="232" r="9" fill="var(--terra)" opacity="0.35"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRIMERA SESIÓN GRATIS ============ -->
+<section class="section" style="padding-top:20px">
+  <div class="container">
+    <div class="banner-free reveal">
+      <div>
+        <span class="eyebrow">Sin compromiso</span>
+        <h2>Tu primera sesión psicológica es gratuita</h2>
+        <p>Habla con un profesional en formación, supervisado, durante 45 minutos. Sin tarjeta, sin letra pequeña: solo un espacio para empezar a ordenar lo que sientes.</p>
+        <a href="profesionales.html#voluntarios" class="btn btn-primary">Reservar sesión gratuita</a>
+      </div>
+      <svg viewBox="0 0 200 200" aria-hidden="true" style="width:100%;max-width:220px;margin:0 auto;">
+        <circle cx="100" cy="100" r="90" fill="rgba(255,255,255,0.06)"/>
+        <rect x="50" y="60" width="100" height="80" rx="14" fill="rgba(255,255,255,0.12)"/>
+        <circle cx="100" cy="92" r="16" fill="var(--ochre)"/>
+        <path d="M76 130C76 113 122 113 124 130" stroke="var(--ochre)" stroke-width="6" stroke-linecap="round" fill="none"/>
+        <path d="M68 60 L68 40 M100 60 L100 36 M132 60 L132 40" stroke="rgba(255,255,255,0.4)" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ESTADÍSTICAS DE IMPACTO ============ -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Impacto</span>
+      <h2>Resultados que se sienten</h2>
+    </div>
+    <div class="stats-grid reveal">
+      <div class="stat-card">
+        <div class="stat-num">42K+</div>
+        <div class="stat-label">Personas acompañadas</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">680+</div>
+        <div class="stat-label">Profesionales activos</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">91%</div>
+        <div class="stat-label">Reportan mejora a 8 semanas</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">4.8/5</div>
+        <div class="stat-label">Valoración promedio</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BENEFICIOS ============ -->
+<section class="section" id="beneficios">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Por qué ConectaMente</span>
+      <h2>Todo lo que necesitas para tu bienestar, en un solo lugar</h2>
+      <p class="lede">Desde tu primer registro emocional hasta tu sesión número cien, la plataforma crece contigo.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card reveal">
+        <div class="benefit-icon terra">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.4-9.6-9A5.6 5.6 0 0 1 12 5.5 5.6 5.6 0 0 1 21.6 12c-2.6 4.6-9.6 9-9.6 9Z"/></svg>
+        </div>
+        <h3>Acompañamiento humano</h3>
+        <p>Terapeutas, coaches y mentores reales, verificados y con seguimiento continuo de tu proceso.</p>
+      </div>
+      <div class="benefit-card reveal">
+        <div class="benefit-icon sage">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l5-5.5 4 3L17 8l4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Seguimiento emocional</h3>
+        <p>Registra cómo te sientes cada día y observa tu evolución en gráficos simples y honestos.</p>
+      </div>
+      <div class="benefit-card reveal">
+        <div class="benefit-icon ochre">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v4M12 17v4M5 12H3M21 12h-2" stroke-linecap="round"/><circle cx="12" cy="12" r="5"/></svg>
+        </div>
+        <h3>Recursos a tu medida</h3>
+        <p>Artículos, audios y técnicas elegidos según lo que estás viviendo, no contenido genérico.</p>
+      </div>
+      <div class="benefit-card reveal">
+        <div class="benefit-icon terra">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 20a5 5 0 0 0-10 0M12 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 20a5 5 0 0 0-4.2-4.95M16.5 12.5A4 4 0 0 0 17 4.6" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Comunidad sin juicio</h3>
+        <p>Foros y espacios moderados donde compartir lo que vives, con personas que entienden.</p>
+      </div>
+      <div class="benefit-card reveal">
+        <div class="benefit-icon sage">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3 8-8M21 12a9 9 0 1 1-5.3-8.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Progreso que se ve</h3>
+        <p>Un sistema de logros que celebra la constancia, no la perfección.</p>
+      </div>
+      <div class="benefit-card reveal">
+        <div class="benefit-icon ochre">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="17" rx="2.5"/><path d="M8 2.5v3M16 2.5v3M3 9.5h18" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Agenda flexible</h3>
+        <p>Reserva, reagenda o cancela sesiones en segundos, sin llamadas ni esperas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROFESIONALES DESTACADOS ============ -->
+<section class="section section-alt" id="profesionales">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Profesionales destacados</span>
+      <h2>Personas que saben escuchar</h2>
+      <p class="lede">Una muestra de nuestra comunidad de especialistas, todos verificados y evaluados por usuarios reales.</p>
+    </div>
+    <div class="scroller reveal">
+      <article class="pro-card">
+        <div class="pro-photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke-linecap="round"/></svg>
+        </div>
+        <div class="pro-body">
+          <span class="pro-tag">Psicología clínica</span>
+          <h4>Camila Reyes</h4>
+          <p class="pro-spec">Ansiedad y duelo · 9 años de experiencia</p>
+          <div class="pro-meta">
+            <span class="pro-rating"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg> 4.9</span>
+            <span>Desde $28.000</span>
+          </div>
+        </div>
+      </article>
+      <article class="pro-card">
+        <div class="pro-photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke-linecap="round"/></svg>
+        </div>
+        <div class="pro-body">
+          <span class="pro-tag">Coaching de vida</span>
+          <h4>Matías Soto</h4>
+          <p class="pro-spec">Propósito y carrera · 6 años de experiencia</p>
+          <div class="pro-meta">
+            <span class="pro-rating"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg> 4.8</span>
+            <span>Desde $22.000</span>
+          </div>
+        </div>
+      </article>
+      <article class="pro-card">
+        <div class="pro-photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke-linecap="round"/></svg>
+        </div>
+        <div class="pro-body">
+          <span class="pro-tag">Mentoría vocacional</span>
+          <h4>Daniela Ortiz</h4>
+          <p class="pro-spec">Estudiantes y primer empleo · 4 años</p>
+          <div class="pro-meta">
+            <span class="pro-rating"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg> 5.0</span>
+            <span>Desde $18.000</span>
+          </div>
+        </div>
+      </article>
+      <article class="pro-card">
+        <div class="pro-photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke-linecap="round"/></svg>
+        </div>
+        <div class="pro-body">
+          <span class="pro-tag">Mindfulness</span>
+          <h4>Tomás Vidal</h4>
+          <p class="pro-spec">Estrés laboral y regulación · 7 años</p>
+          <div class="pro-meta">
+            <span class="pro-rating"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg> 4.7</span>
+            <span>Desde $20.000</span>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div style="margin-top:34px; text-align:center;">
+      <a href="profesionales.html" class="btn btn-ghost">Ver todos los profesionales</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TALLERES PRÓXIMOS ============ -->
+<section class="section" id="talleres">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Talleres próximos</span>
+      <h2>Aprende en comunidad</h2>
+      <p class="lede">Sesiones grupales en vivo, guiadas por especialistas, sobre los temas que más nos preguntan.</p>
+    </div>
+    <div class="workshop-grid">
+      <div class="workshop-card reveal">
+        <div class="workshop-date"><span class="day">24</span><span class="mon">Jun</span></div>
+        <h4>Calmar la ansiedad antes de exámenes</h4>
+        <p>Técnicas prácticas de respiración y enfoque para épocas de alta exigencia académica.</p>
+        <div class="workshop-foot">
+          <span class="workshop-price">Gratuito</span>
+          <a href="comunidad.html#talleres" class="btn btn-ghost btn-sm">Inscribirme</a>
+        </div>
+      </div>
+      <div class="workshop-card reveal">
+        <div class="workshop-date"><span class="day">29</span><span class="mon">Jun</span></div>
+        <h4>Límites sanos en el trabajo</h4>
+        <p>Cómo decir que no sin culpa y proteger tu energía en entornos laborales demandantes.</p>
+        <div class="workshop-foot">
+          <span class="workshop-price">Premium</span>
+          <a href="comunidad.html#talleres" class="btn btn-ghost btn-sm">Inscribirme</a>
+        </div>
+      </div>
+      <div class="workshop-card reveal">
+        <div class="workshop-date"><span class="day">3</span><span class="mon">Jul</span></div>
+        <h4>Introducción a la atención plena</h4>
+        <p>Primeros pasos en mindfulness para quienes recién empiezan a explorar esta práctica.</p>
+        <div class="workshop-foot">
+          <span class="workshop-price">Gratuito</span>
+          <a href="comunidad.html#talleres" class="btn btn-ghost btn-sm">Inscribirme</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RECURSOS GRATUITOS DE LA SEMANA ============ -->
+<section class="section section-alt" id="recursos">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Esta semana, sin costo</span>
+      <h2>Recursos gratuitos</h2>
+    </div>
+    <div class="resource-grid">
+      <div class="resource-card reveal">
+        <span class="resource-type">Artículo</span>
+        <h4>Cómo reconocer el agotamiento antes de que sea crisis</h4>
+        <a href="recursos.html" class="resource-link">Leer ahora <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="resource-card reveal">
+        <span class="resource-type">Video</span>
+        <h4>Respiración 4-7-8 explicada en 3 minutos</h4>
+        <a href="recursos.html" class="resource-link">Ver ahora <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="resource-card reveal">
+        <span class="resource-type">Infografía</span>
+        <h4>El mapa de las emociones difíciles</h4>
+        <a href="recursos.html" class="resource-link">Descargar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="resource-card reveal">
+        <span class="resource-type">Podcast</span>
+        <h4>Hablemos de salud mental en el trabajo</h4>
+        <a href="recursos.html" class="resource-link">Escuchar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIOS ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Voces de la comunidad</span>
+      <h2>Historias que nos mueven</h2>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card reveal">
+        <div class="stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg>
+        </div>
+        <p>"Empecé con la sesión gratuita sin esperar mucho, y fue el primer paso de un proceso que ya lleva ocho meses. Sentí que por fin alguien me escuchaba sin apurarme."</p>
+        <div class="testi-author">
+          <span class="testi-avatar" style="background:var(--terra)">V</span>
+          <div><div class="name">Valentina P.</div><div class="role">Usuaria desde 2025</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg>
+        </div>
+        <p>"El diario emocional me ayudó a notar patrones que llevaba años ignorando. No es magia, pero es el espacio diario que necesitaba para parar y mirar hacia adentro."</p>
+        <div class="testi-author">
+          <span class="testi-avatar" style="background:var(--sage)">J</span>
+          <div><div class="name">Javier M.</div><div class="role">Usuario desde 2024</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" opacity="0.3"><path d="M12 2l3.1 6.7 7.4.9-5.5 5 1.6 7.3L12 18.3 5.4 21.9 7 14.6 1.5 9.6l7.4-.9z"/></svg>
+        </div>
+        <p>"Como empresa, contratamos el plan corporativo para nuestro equipo. Las charlas mensuales cambiaron la conversación sobre salud mental en la oficina, de verdad."</p>
+        <div class="testi-author">
+          <span class="testi-avatar" style="background:var(--plum)">R</span>
+          <div><div class="name">Rocío A.</div><div class="role">People & Culture, Lumen S.A.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLANES (preview) ============ -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Planes</span>
+      <h2>Elige cómo quieres avanzar</h2>
+      <p class="lede">Empieza gratis. Sube de plan cuando sientas que necesitas más acompañamiento.</p>
+    </div>
+    <div class="plans-grid">
+      <div class="plan-card reveal">
+        <div class="plan-name">Gratuito</div>
+        <p class="plan-desc">Para empezar a explorar tu bienestar sin compromiso.</p>
+        <div class="plan-price">$0<span>/mes</span></div>
+        <ul class="plan-features">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Primera sesión gratuita</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Material semanal</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Explorador de emociones</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Acceso a la comunidad</li>
+        </ul>
+        <a href="auth.html?modo=registro" class="btn btn-ghost">Comenzar gratis</a>
+      </div>
+      <div class="plan-card featured reveal">
+        <span class="plan-badge">Más elegido</span>
+        <div class="plan-name">Premium</div>
+        <p class="plan-desc">Para quienes quieren un seguimiento más cercano.</p>
+        <div class="plan-price">$9.990<span>/mes</span></div>
+        <ul class="plan-features">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Descuentos en sesiones</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Recursos exclusivos</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Talleres especiales</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Seguimiento emocional avanzado</li>
+        </ul>
+        <a href="planes.html" class="btn btn-primary">Elegir premium</a>
+      </div>
+      <div class="plan-card reveal">
+        <div class="plan-name">Empresas</div>
+        <p class="plan-desc">Bienestar organizacional para tu equipo.</p>
+        <div class="plan-price">A medida</div>
+        <ul class="plan-features">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Charlas organizacionales</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Programas semestrales o anuales</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg> Acompañamiento corporativo</li>
+        </ul>
+        <a href="planes.html#empresas" class="btn btn-ghost">Hablar con ventas</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="section">
+  <div class="container">
+    <div class="cta-final reveal">
+      <h2>Tu bienestar no necesita esperar al lunes</h2>
+      <p>Crea tu cuenta en menos de dos minutos y agenda tu primera sesión gratuita hoy mismo.</p>
+      <div class="cta-final-btns">
+        <a href="auth.html?modo=registro" class="btn btn-primary">Comenzar gratis</a>
+        <a href="profesionales.html" class="btn btn-ghost">Explorar profesionales</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="28" r="14" fill="rgba(255,255,255,0.08)"/><path d="M24 28C24 28 21 18 12 16C12 16 13 26 24 28Z" fill="#9CB089"/><path d="M24 28C24 28 27 16 38 14C38 14 37 25 24 28Z" fill="#7E9270"/><circle cx="24" cy="30" r="9" fill="#E8BD7E"/></svg>
+          ConectaMente
+        </div>
+        <p>Una plataforma de bienestar emocional, terapia, coaching y comunidad. Diseño de producto — demo visual sin backend.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Plataforma</h5>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="emociones.html">Explorador de emociones</a>
+        <a href="diario.html">Diario emocional</a>
+        <a href="recursos.html">Recursos</a>
+      </div>
+      <div class="footer-col">
+        <h5>Profesionales</h5>
+        <a href="profesionales.html">Directorio</a>
+        <a href="profesionales.html#voluntarios">Sesión gratuita</a>
+        <a href="portal-profesional.html">Portal profesional</a>
+      </div>
+      <div class="footer-col">
+        <h5>Empresas</h5>
+        <a href="portal-empresa.html">Portal empresas</a>
+        <a href="planes.html#empresas">Planes corporativos</a>
+      </div>
+      <div class="footer-col">
+        <h5>Compañía</h5>
+        <a href="#">Sobre nosotros</a>
+        <a href="#">Privacidad</a>
+        <a href="#">Términos</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ConectaMente. Maqueta de diseño UX/UI sin funcionalidad real.</span>
+      <div class="footer-socials">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v6M8 7.5v.01M12 16v-3.5c0-1.4 1-2.5 2.3-2.5S16 11.1 16 12.5V16"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ CHATBOT FLOTANTE ============ -->
+<button class="chat-fab" id="chatFab" aria-label="Abrir chat de bienvenida" aria-expanded="false">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.5 8.5 0 1 1-3.8-7.1L21 3l-1 4.3a8.4 8.4 0 0 1 1 4.2Z" stroke-linejoin="round"/><circle cx="9" cy="11.5" r="1" fill="currentColor"/><circle cx="13" cy="11.5" r="1" fill="currentColor"/></svg>
+</button>
+
+<div class="chat-window" id="chatWindow">
+  <div class="chat-head">
+    <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="28" r="14" fill="rgba(255,255,255,0.12)"/><path d="M24 28C24 28 21 18 12 16C12 16 13 26 24 28Z" fill="#9CB089"/><path d="M24 28C24 28 27 16 38 14C38 14 37 25 24 28Z" fill="#7E9270"/><circle cx="24" cy="30" r="9" fill="#E8BD7E"/></svg>
+    <div>
+      <div class="title">Mente</div>
+      <div class="sub">Asistente de bienvenida</div>
+    </div>
+  </div>
+  <div class="chat-body" id="chatBody"></div>
+  <div class="chat-quick" id="chatQuick"></div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
